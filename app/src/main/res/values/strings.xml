@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Thmanyah</string>
+    <string name="try_again">Try Again</string>
+    <string name="connection_poor_error_msg">Connection Poor</string>
+    <string name="connection_error_msg">Check your Connection</string>
+    <string name="general_error_msg">Something Wrong happens, please try again</string>
+</resources>
